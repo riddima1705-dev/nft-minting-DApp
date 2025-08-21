@@ -1,0 +1,12 @@
+{
+  "name": "nft-minting-dapp",
+  "version": "1.0.0",
+  "description": "A simple NFT minting DApp using Hardhat",
+  "scripts": {
+    "test": "npx hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
